@@ -1,0 +1,6 @@
+.venv/
+.tools/
+.runtime/
+__pycache__/
+*.py[cod]
+BackEnd/pdfTemplate/exemplo_traduzido.pdf
